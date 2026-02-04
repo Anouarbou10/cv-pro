@@ -1,0 +1,47 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #000000;
+    max-width: 800px;
+    margin: 40PX auto;
+    background-color: white;
+}
+header {
+    background: rgb(61, 58, 104);
+    color: white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 8px 8px ;
+}
+
+section {
+    background: white;
+    padding: 20px;
+    margin-bottom: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    border-radius: 8px 8px ;
+}
+h2 {
+    border-bottom: 2px solid #3498db;
+    color: #2c3e50;
+}
+img {
+  border-radius: 50%;
+  text-align: left;
+  width: 165px;
+  height: 165PX;
+  padding: 10PX;
+  object-fit: cover;
+}
+  .bar {
+    width: 10%;
+    height: 12px;
+    background-color: rgb(215, 212, 212);
+    
+  }
+
+  .bar-level {
+    height: 100%;
+    background-color:rgb(47, 47, 108);
+    
+  }
